@@ -1,0 +1,12 @@
+# Build artifacts & binaries
+bin/
+obj/
+*.exe
+*.pdb
+*.dll
+*.user
+*.suo
+*.cache
+.vs/
+__pycache__/
+*.pyc
